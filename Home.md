@@ -2,6 +2,7 @@ The TodoLight repo is a WebApi project using F#.  I am using this repo to implem
 
 Planning to implement the following:
 
+* Add Tests
 * Authentication
 * Composite Root
 * Messaging
