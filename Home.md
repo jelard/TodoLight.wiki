@@ -5,5 +5,7 @@ Planning to implement the following:
 * Authentication
 * Composite Root
 * Messaging
+* Use Paket
+* Use Fake
 
 
